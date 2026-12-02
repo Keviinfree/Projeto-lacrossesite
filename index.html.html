@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acessibilidade | Lacrosse Brasil</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Barra Superior de Acessibilidade Rápida -->
+  <div class="accessibility-bar" role="region" aria-label="Controles Rápidos de Acessibilidade">
+    <div class="container flex-between">
+      <span>Acessibilidade Rápida:</span>
+      <div class="acc-controls">
+        <button id="font-decrease" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button id="font-reset" aria-label="Restaurar tamanho da fonte">A</button>
+        <button id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button id="theme-toggle" aria-label="Alternar modo claro e escuro">🌙 Modo Escuro</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="main-header">
+    <div class="container flex-between">
+      <a href="index.html" class="logo">LACROSSE<span>BR</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="index.html#pesquisa-abas">Sobre o Esporte</a></li>
+          <li><a href="index.html#posicoes">Posições</a></li>
+          <li><a href="acessibilidade.html" aria-current="page">Acessibilidade</a></li>
+          <li><a href="login.html" class="btn-nav">Área do Atleta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Central de Acessibilidade</h1>
+    <p class="section-subtitle">
+      Personalize a aparência do portal <strong>Lacrosse Brasil</strong> de acordo com suas necessidades visuais e de leitura. Todas as preferências são salvas automaticamente para todo o site.
+    </p>
+
+    <!-- Painel Interativo de Configurações -->
+    <section class="acc-panel-grid" aria-label="Configurações de Exibição">
+      <!-- Card 1: Tema Claro / Escuro -->
+      <article class="card acc-card">
+        <div class="card-body">
+          <h2>🌓 Tema Visual (Claro / Escuro)</h2>
+          <p>Alterne entre o modo claro de alta luminosidade e o modo escuro para reduzir o cansaço visual em ambientes com pouca luz.</p>
+          <div class="acc-btn-group">
+            <button type="button" id="set-light-mode" class="btn-option">☀️ Modo Claro</button>
+            <button type="button" id="set-dark-mode" class="btn-option">🌙 Modo Escuro</button>
+          </div>
+          <p class="status-text" id="theme-status" aria-live="polite"></p>
+        </div>
+      </article>
+
+      <!-- Card 2: Tamanho da Tipografia -->
+      <article class="card acc-card">
+        <div class="card-body">
+          <h2>🔠 Tamanho da Fonte</h2>
+          <p>Ajuste a escala global dos textos sem quebrar o alinhamento responsivo das páginas.</p>
+          <div class="acc-btn-group">
+            <button type="button" id="panel-font-decrease" class="btn-option">A- Diminuir</button>
+            <button type="button" id="panel-font-reset" class="btn-option">A Padrão (100%)</button>
+            <button type="button" id="panel-font-increase" class="btn-option">A+ Aumentar</button>
+          </div>
+          <p class="status-text" id="font-status" aria-live="polite"></p>
+        </div>
+      </article>
+
+      <!-- Card 3: Espaçamento de Leitura e Alto Contraste -->
+      <article class="card acc-card">
+        <div class="card-body">
+          <h2>👁️ Leitura e Contraste</h2>
+          <p>Ative o reforço de contraste nas bordas e maior espaçamento entre linhas para facilitar a leitura.</p>
+          <div class="acc-btn-group">
+            <button type="button" id="toggle-contrast" class="btn-option">⚡ Alto Contraste</button>
+            <button type="button" id="toggle-spacing" class="btn-option">📏 Espaçamento Ampliado</button>
+          </div>
+          <p class="status-text" id="reading-status" aria-live="polite"></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Seção Informativa: Diretrizes WCAG 2.1 e Atalhos -->
+    <section class="section" aria-label="Recursos de Acessibilidade Implementados">
+      <h2 class="section-title">Recursos e Atalhos de Teclado</h2>
+      <div class="tabs-content acc-info-box">
+        <ul class="acc-checklist">
+          <li><strong>Conformidade WCAG 2.1:</strong> Paleta institucional (Verde <code>#1B4332</code> / <code>#34D399</code> e Âmbar <code>#B45309</code> / <code>#FBBF24</code>) validada para alto contraste de texto.</li>
+          <li><strong>Indicação Não-Dependente de Cor:</strong> Alertas de formulário e abas ativas combinam cores, bordas e ícones descritivos.</li>
+          <li><strong>Navegação por Teclado:</strong> Utilize a tecla <kbd>Tab</kbd> para navegar entre links, botões e campos com indicador de foco visível, e as setas <kbd>←</kbd> <kbd>→</kbd> no carrossel.</li>
+          <li><strong>Leitores de Tela:</strong> Estrutura semântica em HTML5 com atributos <code>aria-label</code>, <code>aria-selected</code>, <code>role="alert"</code> e textos alternativos (<code>alt</code>) em todas as imagens.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="main-footer">
+    <div class="container flex-between">
+      <div>
+        <p><strong>Lacrosse Brasil</strong> – Projeto Final de Desenvolvimento de Interfaces (2/2026)</p>
+        <p>Desenvolvido por Luis Eduardo Loureiro Pinho | RA: 22603471</p>
+      </div>
+      <div>
+        <a href="index.html">Voltar à Página Principal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
